@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Seguiment de temporada</title>
+<link rel="preload" href="recursos/fonts/LabGrotesque-Light.otf" as="font" type="font/otf" crossorigin>
+<link rel="stylesheet" href="css/estil.css">
+</head>
+<body>
+<!-- Els textos, el nom i el logotip de la marca i el contacte surten de les dades (js/dades.js):
+     cada element amb data-t s'omple amb el text d'aquella clau. -->
+
+<a class="salta" href="#novetats" data-t="salta"></a>
+
+<header class="barra" id="barra" data-fons="torrat">
+  <a class="signatura" id="signatura" href="#novetats">
+    <img class="logo-marca sobre-fosc" id="logo-fosc" alt="" hidden>
+    <img class="logo-marca sobre-clar" id="logo-clar" alt="" hidden>
+    <span class="nom-marca" id="nom-marca"></span>
+    <span class="signatura-x" aria-hidden="true"></span>
+    <svg class="logo-line" viewBox="0 0 765.493 100" role="img" aria-label="LINE"><path fill="currentColor" d="M20.872 0H46.925L30.676 77.591H77.454L72.694 100H0L20.872 0M552.906 0H579.655L603.043 65.406H603.327L615.795 0H641.006L620.134 100H593.386L570.271 34.594H569.988L557.245 100H532.034L552.906 0M685.659 0H765.493L760.733 22.409H706.952L703.73 38.374H753.309L749.107 58.541H699.528L695.601 77.591H749.803L745.042 100H664.935L685.659 0M118.333 60.794L122.626 40.627H503.366L499.072 60.794H118.333"/></svg>
+  </a>
+  <nav class="index" aria-label="Apartats">
+    <a href="#novetats"><b>01</b> <span data-t="nav.novetats"></span></a>
+    <a href="#temporada"><b>02</b> <span data-t="nav.temporada"></span></a>
+    <a href="#diari"><b>03</b> <span data-t="nav.diari"></span></a>
+    <a href="#presencia"><b>04</b> <span data-t="nav.presencia"></span></a>
+    <a href="#estacions"><b>05</b> <span data-t="nav.estacions"></span></a>
+  </nav>
+  <p class="barra-data" id="barra-data"></p>
+</header>
+
+<main>
+  <!-- 01 · Novetats de la quinzena -->
+  <section class="s s-novetats" id="novetats" data-fons="torrat" aria-labelledby="t-novetats">
+    <div class="obertura" id="obertura"></div>
+    <div class="cx">
+      <div class="subcap">
+        <h3 class="etq" data-t="nov.llista"></h3>
+        <div class="rail" data-s="nov" role="group" aria-label="Estació"></div>
+      </div>
+      <div id="nov" class="canvia"></div>
+    </div>
+  </section>
+
+  <!-- 02 · La temporada fins ara -->
+  <section class="s" id="temporada" data-fons="neu" aria-labelledby="t-temporada">
+    <div class="cx">
+      <header class="cap" data-rev>
+        <p class="cap-n">02</p>
+        <h2 id="t-temporada" data-t="tem.titol"></h2>
+        <p class="cap-meta" id="tem-meta"></p>
+      </header>
+      <div class="rail" data-s="tem" role="group" aria-label="Estació"></div>
+      <div id="tem" class="canvia"></div>
+    </div>
+  </section>
+
+  <!-- 03 · Diari de la temporada -->
+  <section class="s s-diari" id="diari" data-fons="neu" aria-labelledby="t-diari">
+    <div class="cx">
+      <header class="cap" data-rev>
+        <p class="cap-n">03</p>
+        <h2 id="t-diari" data-t="dia.titol"></h2>
+        <p class="cap-meta" id="dia-meta"></p>
+      </header>
+      <div class="rail" data-s="dia" role="group" aria-label="Estació"></div>
+      <div id="dia" class="canvia"></div>
+    </div>
+  </section>
+
+  <!-- 04 · On es veu la marca -->
+  <section class="s s-presencia" id="presencia" data-fons="torrat" aria-labelledby="t-presencia">
+    <div class="cx">
+      <header class="cap" data-rev>
+        <p class="cap-n">04</p>
+        <h2 id="t-presencia" data-t="on.titol"></h2>
+        <p class="cap-meta" id="on-meta"></p>
+      </header>
+      <div class="rail" data-s="on" role="group" aria-label="Estació"></div>
+      <div id="on" class="canvia"></div>
+    </div>
+  </section>
+
+  <!-- 05 · Les estacions -->
+  <section class="s s-estacions" id="estacions" data-fons="paper" aria-labelledby="t-estacions">
+    <div class="cx">
+      <header class="cap cap-menor" data-rev>
+        <p class="cap-n">05</p>
+        <h2 id="t-estacions" data-t="est.titol"></h2>
+        <p class="cap-meta" data-t="est.meta"></p>
+      </header>
+      <div class="rail" data-s="est" role="group" aria-label="Estació"></div>
+      <div id="est" class="canvia"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="peu" data-fons="negre">
+  <div class="cx peu-graella">
+    <svg class="peu-line" viewBox="0 0 765.493 100" role="img" aria-label="LINE"><path fill="currentColor" d="M20.872 0H46.925L30.676 77.591H77.454L72.694 100H0L20.872 0M552.906 0H579.655L603.043 65.406H603.327L615.795 0H641.006L620.134 100H593.386L570.271 34.594H569.988L557.245 100H532.034L552.906 0M685.659 0H765.493L760.733 22.409H706.952L703.73 38.374H753.309L749.107 58.541H699.528L695.601 77.591H749.803L745.042 100H664.935L685.659 0M118.333 60.794L122.626 40.627H503.366L499.072 60.794H118.333"/></svg>
+    <div class="peu-contacte">
+      <p class="etq" data-t="peu.contacteTitol"></p>
+      <p class="peu-nom" id="peu-nom"></p>
+      <p id="peu-rol"></p>
+    </div>
+    <div class="peu-notes">
+      <p class="etq" data-t="peu.xifresTitol"></p>
+      <p data-t="peu.xifres"></p>
+    </div>
+    <p class="peu-legal" data-t="peu.legal"></p>
+  </div>
+</footer>
+
+<!-- Visor de fotografies i vídeo -->
+<div class="visor" id="visor" role="dialog" aria-modal="true" aria-label="Fotografies" hidden>
+  <button class="visor-tanca" type="button" data-visor="tanca" data-t="comu.tanca"></button>
+  <button class="visor-pas ant" type="button" data-visor="ant" aria-label="Anterior"><span></span></button>
+  <figure class="visor-fig"><div class="visor-media" id="visor-media"></div><figcaption id="visor-peu"></figcaption></figure>
+  <button class="visor-pas seg" type="button" data-visor="seg" aria-label="Següent"><span></span></button>
+</div>
+
+<!-- Només es veu mentre les dades estiguin marcades com a dades de mostra -->
+<p class="mostra" id="mostra" data-t="comu.mostra" hidden></p>
+
+<script src="js/dades.js"></script>
+<script src="js/nucli.js"></script>
+<script src="js/model.js"></script>
+<script src="js/vistes.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

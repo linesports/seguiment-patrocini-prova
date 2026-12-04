@@ -1,0 +1,61 @@
+{
+ "nota": "Entrada de l'importador de mostra: titular i entradeta de cada quinzena i fotografies de suports. Dades de mostra.",
+ "quinzenes": {
+  "q01": {
+   "titular": "La temporada arrenca amb Nescafé a les sis estacions.",
+   "text": "Els suports ja són a lloc, el producte ha entrat a cinc cafeteries i han sortit les primeres publicacions des de Boí Taüll i Espot."
+  },
+  "q02": {
+   "titular": "Primer cafè de la temporada a La Molina.",
+   "text": "Dos dies de degustació a peu de pista per Nadal i un sorteig a Pirineu 365 que ha portat 1.290 contactes nous."
+  },
+  "q03": {
+   "titular": "Quinzena de continuïtat a Vall de Núria i Vallter.",
+   "text": "Dues publicacions als canals de les estacions i el bloc de Nescafé a la newsletter de gener."
+  },
+  "q04": {
+   "titular": "Cafè a la base d’Espot i segon sorteig de la temporada.",
+   "text": "Una jornada de degustació en ple cap de setmana i el sorteig dels forfets de temporada a Pirineu 365."
+  },
+  "q05": {
+   "titular": "Dos dies de cafè a peu de pista a Boí Taüll.",
+   "text": "Degustació, fotografia de record i reportatge en vídeo a la terrassa de la base, amb 410 fotografies impreses."
+  },
+  "q06": {
+   "titular": "Clients de Nescafé a La Molina i cafè al refugi de Port Ainé.",
+   "text": "La primera jornada amb clients de distribució i una activació més a peu de pista."
+  },
+  "q07": {
+   "titular": "El Repte de primavera i un cap de setmana amb convidats.",
+   "text": "Tercer sorteig a Pirineu 365 i allotjament per a guanyadors i clients, a més de la newsletter de març."
+  },
+  "q08": {
+   "titular": "Setmana Santa a La Molina.",
+   "text": "Dos dies de degustació amb l’estació plena i la jornada de Vallter, feta el dia 20."
+  },
+  "q09": {
+   "titular": "La temporada es tanca amb cafè de primavera a Vall de Núria.",
+   "text": "Les últimes publicacions, la newsletter d’abril i dos dies de degustació a la vall."
+  }
+ },
+ "fotosSuports": [
+  {
+   "data": "2027-02-07",
+   "src": "recursos/media/boi-senyalistica.webp",
+   "alt": "Gandules i cartell de Nescafé a la terrassa de Boí Taüll",
+   "peu": "Cartell i gandules a la terrassa de la base",
+   "amplada": 1080,
+   "alcada": 1440,
+   "suport": "nes-s1"
+  },
+  {
+   "data": "2027-02-07",
+   "src": "recursos/media/boi-ambient.webp",
+   "alt": "Terrassa de la base de Boí Taüll amb la banderola i les gandules de Nescafé",
+   "peu": "Banderola i gandules a la base de l’estació",
+   "amplada": 1440,
+   "alcada": 1080,
+   "suport": "nes-s2"
+  }
+ ]
+}

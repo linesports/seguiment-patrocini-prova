@@ -1,0 +1,368 @@
+{
+ "versio": 1,
+ "mostra": true,
+ "temporada": {
+  "nom": "2026–27",
+  "inici": "2026-12-05",
+  "fi": "2027-04-11",
+  "font": "FGC · Turisme de Muntanya"
+ },
+ "quinzenes": [
+  {
+   "id": "q01",
+   "inici": "2026-12-05",
+   "fi": "2026-12-15",
+   "publicada": "2026-12-18"
+  },
+  {
+   "id": "q02",
+   "inici": "2026-12-16",
+   "fi": "2026-12-31",
+   "publicada": "2027-01-03"
+  },
+  {
+   "id": "q03",
+   "inici": "2027-01-01",
+   "fi": "2027-01-15",
+   "publicada": "2027-01-18"
+  },
+  {
+   "id": "q04",
+   "inici": "2027-01-16",
+   "fi": "2027-01-31",
+   "publicada": "2027-02-03"
+  },
+  {
+   "id": "q05",
+   "inici": "2027-02-01",
+   "fi": "2027-02-15",
+   "publicada": "2027-02-18"
+  },
+  {
+   "id": "q06",
+   "inici": "2027-02-16",
+   "fi": "2027-02-28",
+   "publicada": "2027-03-03"
+  },
+  {
+   "id": "q07",
+   "inici": "2027-03-01",
+   "fi": "2027-03-15",
+   "publicada": "2027-03-18"
+  },
+  {
+   "id": "q08",
+   "inici": "2027-03-16",
+   "fi": "2027-03-31",
+   "publicada": "2027-04-03"
+  },
+  {
+   "id": "q09",
+   "inici": "2027-04-01",
+   "fi": "2027-04-11",
+   "publicada": "2027-04-14"
+  }
+ ],
+ "mapa": {
+  "src": "recursos/terreny/contorns-pirineu.svg",
+  "oest": 0.75,
+  "est": 2.35,
+  "sud": 42.12,
+  "nord": 42.62
+ },
+ "ordre": [
+  "boi-taull",
+  "espot",
+  "port-aine",
+  "la-molina",
+  "vall-de-nuria",
+  "vallter"
+ ],
+ "estacions": {
+  "boi-taull": {
+   "nom": "Boí Taüll",
+   "comarca": "Alta Ribagorça",
+   "lat": 42.4846,
+   "lon": 0.8665,
+   "cota": [
+    2020,
+    2751
+   ],
+   "domini": {
+    "km": 45,
+    "pistes": 44
+   },
+   "corbes": "recursos/terreny/boi-taull.svg",
+   "periodes": {
+    "q01": {
+     "visites": 8060,
+     "diesOberts": 9,
+     "km": 23.5,
+     "pistes": 23
+    },
+    "q02": {
+     "visites": 31170,
+     "diesOberts": 15,
+     "km": 35.1,
+     "pistes": 34
+    },
+    "q03": {
+     "visites": 20450,
+     "diesOberts": 13,
+     "km": 41,
+     "pistes": 40
+    },
+    "q04": {
+     "visites": 20410,
+     "diesOberts": 16,
+     "km": 42.2,
+     "pistes": 41
+    },
+    "q05": {
+     "visites": 19880,
+     "diesOberts": 13,
+     "km": 44.7,
+     "pistes": 44
+    }
+   }
+  },
+  "espot": {
+   "nom": "Espot",
+   "comarca": "Pallars Sobirà",
+   "lat": 42.567,
+   "lon": 1.095,
+   "cota": [
+    1500,
+    2500
+   ],
+   "domini": {
+    "km": 25,
+    "pistes": 24
+   },
+   "corbes": "recursos/terreny/espot.svg",
+   "periodes": {
+    "q01": {
+     "visites": 7090,
+     "diesOberts": 11,
+     "km": 13,
+     "pistes": 13
+    },
+    "q02": {
+     "visites": 22970,
+     "diesOberts": 16,
+     "km": 21.2,
+     "pistes": 20
+    },
+    "q03": {
+     "visites": 17240,
+     "diesOberts": 15,
+     "km": 22,
+     "pistes": 21
+    },
+    "q04": {
+     "visites": 12500,
+     "diesOberts": 14,
+     "km": 24.5,
+     "pistes": 24
+    },
+    "q05": {
+     "visites": 15870,
+     "diesOberts": 15,
+     "km": 24.8,
+     "pistes": 24
+    }
+   }
+  },
+  "port-aine": {
+   "nom": "Port Ainé",
+   "comarca": "Pallars Sobirà",
+   "lat": 42.427,
+   "lon": 1.203,
+   "cota": [
+    1650,
+    2440
+   ],
+   "domini": {
+    "km": 26.7,
+    "pistes": 25
+   },
+   "corbes": "recursos/terreny/port-aine.svg",
+   "periodes": {
+    "q01": {
+     "visites": 4540,
+     "diesOberts": 9,
+     "km": 15.2,
+     "pistes": 14
+    },
+    "q02": {
+     "visites": 19240,
+     "diesOberts": 16,
+     "km": 21,
+     "pistes": 20
+    },
+    "q03": {
+     "visites": 14260,
+     "diesOberts": 15,
+     "km": 24.2,
+     "pistes": 23
+    },
+    "q04": {
+     "visites": 12920,
+     "diesOberts": 16,
+     "km": 26.2,
+     "pistes": 24
+    },
+    "q05": {
+     "visites": 14120,
+     "diesOberts": 15,
+     "km": 25.5,
+     "pistes": 24
+    }
+   }
+  },
+  "la-molina": {
+   "nom": "La Molina",
+   "comarca": "Cerdanya",
+   "lat": 42.3395,
+   "lon": 1.942,
+   "cota": [
+    1700,
+    2537
+   ],
+   "domini": {
+    "km": 71,
+    "pistes": 61
+   },
+   "corbes": "recursos/terreny/la-molina.svg",
+   "etiqueta": "esquerra",
+   "periodes": {
+    "q01": {
+     "visites": 18720,
+     "diesOberts": 9,
+     "km": 38.2,
+     "pistes": 33
+    },
+    "q02": {
+     "visites": 69180,
+     "diesOberts": 15,
+     "km": 59,
+     "pistes": 51
+    },
+    "q03": {
+     "visites": 50870,
+     "diesOberts": 15,
+     "km": 66.4,
+     "pistes": 57
+    },
+    "q04": {
+     "visites": 42260,
+     "diesOberts": 16,
+     "km": 68.4,
+     "pistes": 59
+    },
+    "q05": {
+     "visites": 42740,
+     "diesOberts": 13,
+     "km": 65.7,
+     "pistes": 56
+    }
+   }
+  },
+  "vall-de-nuria": {
+   "nom": "Vall de Núria",
+   "comarca": "Ripollès",
+   "lat": 42.397,
+   "lon": 2.153,
+   "cota": [
+    1964,
+    2252
+   ],
+   "domini": {
+    "km": 7.6,
+    "pistes": 11
+   },
+   "corbes": "recursos/terreny/vall-de-nuria.svg",
+   "etiqueta": "baix",
+   "periodes": {
+    "q01": {
+     "visites": 7100,
+     "diesOberts": 11,
+     "km": 4.1,
+     "pistes": 6
+    },
+    "q02": {
+     "visites": 21000,
+     "diesOberts": 16,
+     "km": 5.7,
+     "pistes": 8
+    },
+    "q03": {
+     "visites": 16010,
+     "diesOberts": 15,
+     "km": 7.1,
+     "pistes": 10
+    },
+    "q04": {
+     "visites": 14180,
+     "diesOberts": 15,
+     "km": 7,
+     "pistes": 10
+    },
+    "q05": {
+     "visites": 15790,
+     "diesOberts": 15,
+     "km": 7.5,
+     "pistes": 11
+    }
+   }
+  },
+  "vallter": {
+   "nom": "Vallter",
+   "comarca": "Ripollès",
+   "lat": 42.426,
+   "lon": 2.265,
+   "cota": [
+    2000,
+    2535
+   ],
+   "domini": {
+    "km": 13.5,
+    "pistes": 14
+   },
+   "corbes": "recursos/terreny/vallter.svg",
+   "etiqueta": "dalt",
+   "periodes": {
+    "q01": {
+     "visites": 1170,
+     "diesOberts": 4,
+     "km": 7.2,
+     "pistes": 7
+    },
+    "q02": {
+     "visites": 11300,
+     "diesOberts": 16,
+     "km": 11.3,
+     "pistes": 12
+    },
+    "q03": {
+     "visites": 6510,
+     "diesOberts": 13,
+     "km": 12.3,
+     "pistes": 13
+    },
+    "q04": {
+     "visites": 6210,
+     "diesOberts": 14,
+     "km": 12.6,
+     "pistes": 13
+    },
+    "q05": {
+     "visites": 7380,
+     "diesOberts": 15,
+     "km": 13.3,
+     "pistes": 14
+    }
+   }
+  }
+ }
+}

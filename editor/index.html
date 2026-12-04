@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Editor del seguiment</title>
+<link rel="stylesheet" href="editor.css">
+</head>
+<body>
+<header class="cap">
+  <div class="cap-marca">
+    <span class="cap-eina">Seguiment de patrocini</span>
+    <strong id="cap-marca"></strong>
+    <select id="tria-marca" aria-label="Marca" hidden></select>
+  </div>
+  <p class="estat-desat" id="estat-desat" role="status"></p>
+  <div class="cap-botons">
+    <button type="button" class="boto" id="desfes" disabled>Desfés</button>
+    <button type="button" class="boto" id="refes" disabled>Refés</button>
+  </div>
+</header>
+
+<nav class="tasques" id="tasques" aria-label="Tasques">
+  <button type="button" data-p="quinzena">Aquesta quinzena</button>
+  <button type="button" data-p="accions">Accions</button>
+  <button type="button" data-p="marca">On es veu la marca</button>
+  <button type="button" data-p="estacions">Estacions</button>
+  <button type="button" data-p="textos">Textos</button>
+  <button type="button" data-p="publicar">Publicar <span class="insignia" id="insignia-publicar"></span></button>
+  <button type="button" class="tasques-vista" id="vista-mostra" hidden>Mostra la vista prèvia</button>
+</nav>
+
+<div class="taula" id="taula">
+  <main class="pantalla" id="pantalla" tabindex="-1"><p class="carregant">Carregant les dades…</p></main>
+  <aside class="vista" id="vista" aria-label="Vista prèvia de la web">
+    <div class="vista-cap">
+      <p><strong>Així ho veurà el client</strong> <span id="vista-quinzena"></span></p>
+      <div>
+        <button type="button" class="enllac" id="vista-pestanya">Obre-la en una pestanya</button>
+        <button type="button" class="enllac" id="vista-amaga">Amaga</button>
+      </div>
+    </div>
+    <div class="vista-marc" id="vista-marc"></div>
+  </aside>
+</div>
+
+<p class="avis" id="avis" role="status" aria-live="polite"></p>
+<dialog id="dialeg" class="dialeg"></dialog>
+
+<script src="../js/nucli.js"></script>
+<script src="../js/model.js"></script>
+<script src="js/dom.js"></script>
+<script src="js/estat.js"></script>
+<script src="js/mitjans.js"></script>
+<script src="js/p-quinzena.js"></script>
+<script src="js/p-accions.js"></script>
+<script src="js/p-marca.js"></script>
+<script src="js/p-estacions.js"></script>
+<script src="js/p-textos.js"></script>
+<script src="js/p-publicar.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
