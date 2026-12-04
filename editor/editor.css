@@ -284,3 +284,7 @@ td input[type="date"] { min-width: 140px; }
 .dialeg form .dialeg-peu { margin-top: 6px; }
 
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+/* Franja del mode de demostració (allotjament estàtic, sense servidor local) */
+.demo { margin: 0; padding: 7px 20px; background: #f3e3b3; color: #3d3000; font-size: 13.5px; }
+.demo button { margin-left: 6px; padding: 2px 9px; font: inherit; color: inherit; background: none; border: 1px solid currentColor; border-radius: 5px; cursor: pointer; }

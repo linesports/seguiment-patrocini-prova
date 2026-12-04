@@ -30,3 +30,4 @@ L’ordre s’executa dins de `sortida/<marca>/` i fa aparèixer el botó «Puja
 - Les fotografies es redueixen a 2.000 px i perden la ubicació en pujar-les. Els vídeos es converteixen a MP4 amb caràtula si l’ordinador té `ffmpeg`; si no, es desen tal com arriben.
 - Una altra marca és una altra carpeta a `dades/marques/`. Afegir una estació que no sigui al catàleg demana preparar-ne el relleu del mapa (feina tècnica).
 - `js/dades.js`, `sortida/` i `dades/marques/*/versions/` els escriu l’eina: no s’editen a mà.
+- **Demostració en remot.** Si la carpeta se serveix des d’un allotjament estàtic (GitHub Pages), l’editor s’obre en mode de demostració (`editor/js/demo.js`): els canvis es desen només al navegador de qui el prova, publicar no toca la web pública i no s’hi poden pujar fitxers.
