@@ -47,13 +47,13 @@
    "text": "Una jornada de degustació en ple cap de setmana i el sorteig dels forfets de temporada a Pirineu 365."
   },
   "q05": {
-   "titular": "Dos dies de cafè a pe",
+   "titular": "Dos dies de cafè a peu de pista a Boí Taüll.",
    "text": "Degustació, fotografia de record i reportatge en vídeo a la terrassa de la base, amb 410 fotografies impreses.",
    "portada": {
     "accio": "activacio-064",
     "src": "recursos/media/boi-ambient.webp",
-    "x": 57,
-    "y": 53
+    "x": 0,
+    "y": 50
    }
   }
  },
